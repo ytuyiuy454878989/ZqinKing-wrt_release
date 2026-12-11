@@ -3,7 +3,7 @@ name: Release WRT-jdcloud_ipq60xx_immwrt
 run-name: Release - ${{ inputs.model }}
 on:
   schedule:
-    # 每 2 天编译一次（UTC 时间，北京时间 = UTC+8）
+    # 每 20 天编译一次（UTC 时间，北京时间 = UTC+8）
     # UTC 20:00 = 北京时间 04:00
     - cron: '0 20 */20 * *'
   
